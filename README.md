@@ -11,14 +11,7 @@ Real world data is messy. Unlike the pristine data we use from Kaggle or classro
 
 Time series models assume the data is complete --- so you can end up with wrong results if you proceed with using a model but the data is incomplete.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
